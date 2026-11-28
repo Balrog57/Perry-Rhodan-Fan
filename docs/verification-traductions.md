@@ -618,4 +618,4 @@ Le corps original `OEBPS/Text/index_split_062.xhtml` (SHA-256 `fe9e3a510edc4c56e
 
 ## Numéro 1238 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_064.xhtml` (SHA-256 `d117a9acdc93d74ef4759abb16ea61a551e454745ca2f0c785d94aa17b829295`) comporte 795 paragraphes non vides. Les indices 0 à 199 ont été comparés : 112 corrections ciblées et 11 séparations de scènes restaurées. La relecture du reste et les contrôles finaux restent à effectuer.
+Le corps original `OEBPS/Text/index_split_064.xhtml` (SHA-256 `d117a9acdc93d74ef4759abb16ea61a551e454745ca2f0c785d94aa17b829295`) comporte 795 paragraphes non vides. Les indices 0 à 279 ont été comparés : 145 corrections ciblées et 11 séparations de scènes restaurées. La relecture du reste et les contrôles finaux restent à effectuer.
