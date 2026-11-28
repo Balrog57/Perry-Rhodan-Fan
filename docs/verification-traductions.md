@@ -585,3 +585,8 @@ Le corps original `OEBPS/Text/index_split_052.xhtml` (SHA-256 `a45e7bb569e129b22
 ## Numéro 1233 : première vérification achevée
 
 Le corps original `OEBPS/Text/index_split_054.xhtml` (SHA-256 `8c19d733f6b5469a188b1820631560a0c90154e354de31f140e68064937caef0`) contient 893 éléments `p`, dont 820 non vides. Les indices 0 à 819 ont été examinés en comparaison avec le français ; 262 corrections ciblées ont été appliquées, ainsi que des harmonisations de termes et de guillemets. Les 29 séparations de scènes ont été rétablies et un paragraphe coupé au milieu d’une phrase a été réuni. Aucun texte ne subsiste hors paragraphe dans le corps XHTML. LanguageTool a produit 1 383 signalements, dont 1 301 orthographiques largement liés aux noms et termes de la série ; les autres ont été examinés. La compilation complète a réussi (2 758 pages) et les 820 blocs du rendu correspondent au Markdown, avec 29 séparations et 564 paires de guillemets équilibrées. SHA-256 du corps : `5e9bc9db8bd14edc9abe347385470bc2f23ec9567e44df4c9991f88bdcdf63a3`.
+
+
+## Numéro 1234 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_056.xhtml` (SHA-256 `7ed4084ae0d05f0fd8cb4602257ce22d3f96de65d29a0f72c877b859011db42c`) comporte 814 paragraphes non vides. Les indices 0 à 214 ont été comparés à la traduction ; 65 corrections ciblées et les 15 séparations de scènes ont été préparées. Dans la liste de personnages, la source écrit « Plaget » alors que le récit utilise « Piaget » ; cette dernière graphie a été retenue. La suite du roman et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
