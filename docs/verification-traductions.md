@@ -614,3 +614,8 @@ Le contrôle LanguageTool a signalé 1 446 points, dont 1 317 orthographiques pr
 ## Numéro 1237 : première vérification terminée
 
 Le corps original `OEBPS/Text/index_split_062.xhtml` (SHA-256 `fe9e3a510edc4c56e161a7be54b32ec35c2296a6a067cc6034b3d4fa69e95106`) comporte 930 paragraphes non vides. Les indices 0 à 929 ont été comparés à la traduction : 159 corrections ciblées et 12 séparations de scènes ont été préparées. À l’indice 722, « Meidet euch » a été interprété comme une coquille pour « Meldet euch », cohérente avec la réponse suivante ; ce point reste à revoir lors de la vérification de fidélité. Six corrections supplémentaires ont été apportées après examen des signalements de LanguageTool (1 600, dont 1 391 orthographiques souvent liés aux noms propres) et les espacements des guillemets ont été harmonisés. Les 641 paires de guillemets sont équilibrées. La compilation des 2 758 pages a réussi ; les 930 blocs et 12 séparations du rendu local correspondent au texte source. SHA-256 du corps français : `37dff89f6c2c4d2f9489142e430ad3991cda2673ac583ac0d70c6ccde4a461a5`. La vérification approfondie de la fidélité reste à faire dans la seconde phase.
+
+
+## Numéro 1238 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_064.xhtml` (SHA-256 `d117a9acdc93d74ef4759abb16ea61a551e454745ca2f0c785d94aa17b829295`) comporte 795 paragraphes non vides. Les indices 0 à 79 ont été comparés : 51 corrections ciblées et 11 séparations de scènes restaurées. La relecture du reste et les contrôles finaux restent à effectuer.
