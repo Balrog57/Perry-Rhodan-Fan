@@ -580,3 +580,8 @@ Le corps original `OEBPS/Text/index_split_050.xhtml` (SHA-256 `9572ff0fcc43421ff
 ## Numéro 1232 : première vérification achevée
 
 Le corps original `OEBPS/Text/index_split_052.xhtml` (SHA-256 `a45e7bb569e129b2219eebfff26c5d04fe65983d046fb3c8a96e2ae058504b8b`) contient 935 éléments `p`, dont 868 non vides. Les indices 0 à 867 ont été examinés en comparaison avec le français ; 330 corrections ciblées ont été appliquées, ainsi que des harmonisations de termes et de guillemets. Les 26 séparations de scènes ont été rétablies. Aucun texte ne subsiste hors paragraphe dans le corps XHTML. LanguageTool a produit 1 372 signalements, dont 1 303 orthographiques largement liés aux noms et termes de la série ; les autres ont été examinés. La compilation complète a réussi (2 758 pages) et les 868 blocs du rendu correspondent au Markdown, avec 26 séparations et 672 paires de guillemets équilibrées. SHA-256 du corps : `924987b201251d838b9145198c1f81e4130229c43ab18a03c7ca63996a261ff3`. À l’indice 611, la source écrit « verreisen » (partir en voyage) dans une menace de gel ; le texte français retient le sens vraisemblable « congeler », à confirmer sur une autre édition lors du contrôle de fidélité.
+
+
+## Numéro 1233 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_054.xhtml` (SHA-256 `8c19d733f6b5469a188b1820631560a0c90154e354de31f140e68064937caef0`) comporte 820 paragraphes non vides. Les indices 0 à 194 ont été comparés à la traduction ; 60 corrections ciblées et les 29 séparations de scènes ont été préparées. La suite du roman et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
