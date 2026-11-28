@@ -605,4 +605,4 @@ Le contrôle LanguageTool a signalé 1 189 points, dont 1 079 orthographiques pr
 
 ## Numéro 1236 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_060.xhtml` (SHA-256 `6fdf471edf6f9c816fd202081bd1ba5f7d74dfaa47ce8fcf8f300f26c7af1cdc`) comporte 949 paragraphes non vides. Les indices 0 à 119 ont été comparés à la traduction : 35 corrections ciblées et 13 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
+Le corps original `OEBPS/Text/index_split_060.xhtml` (SHA-256 `6fdf471edf6f9c816fd202081bd1ba5f7d74dfaa47ce8fcf8f300f26c7af1cdc`) comporte 949 paragraphes non vides. Les indices 0 à 199 ont été comparés à la traduction : 48 corrections ciblées et 13 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
