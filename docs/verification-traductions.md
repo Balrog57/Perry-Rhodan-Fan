@@ -584,4 +584,4 @@ Le corps original `OEBPS/Text/index_split_052.xhtml` (SHA-256 `a45e7bb569e129b22
 
 ## Numéro 1233 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_054.xhtml` (SHA-256 `8c19d733f6b5469a188b1820631560a0c90154e354de31f140e68064937caef0`) comporte 820 paragraphes non vides. Les indices 0 à 354 ont été comparés à la traduction ; 115 corrections ciblées et les 29 séparations de scènes ont été préparées. La suite du roman et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
+Le corps original `OEBPS/Text/index_split_054.xhtml` (SHA-256 `8c19d733f6b5469a188b1820631560a0c90154e354de31f140e68064937caef0`) comporte 820 paragraphes non vides. Les indices 0 à 494 ont été comparés à la traduction ; 163 corrections ciblées et les 29 séparations de scènes ont été préparées. La suite du roman et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
