@@ -595,6 +595,10 @@ Dans la liste de personnages, la source écrit « Plaget » alors que le récit 
 
 Le contrôle LanguageTool a signalé 981 points, dont 827 orthographiques principalement liés aux noms propres ; les signalements pertinents ont été examinés sans appliquer de correction automatique. La compilation finale a réussi : 2 758 pages produites. Le rendu local correspond au texte Markdown bloc par bloc (815 blocs, 15 séparations), avec 415 paires de guillemets équilibrées ; SHA-256 du corps `ea7d89471ace86689af7447bc18db22d21a471e27b1a324293c22b43fc41a0e7`. La mise en ligne et son contrôle restent à effectuer.
 
-## Numéro 1235 : relecture détaillée en cours
+## Numéro 1235 : première vérification terminée
 
-Le corps original `OEBPS/Text/index_split_058.xhtml` (SHA-256 `6a4334808ef5d5bfb1e9e67181c1db8e8febe3eefde3c38bd094422f881f9f90`) comporte 1 147 paragraphes non vides. Les indices 0 à 1146 ont été comparés à la traduction : 252 corrections ciblées et 25 séparations de scènes ont été préparées. À l’indice 780, « Gas » a été compris comme une coquille pour « Gras », en accord avec le contexte ; ce point reste à examiner lors de la vérification de fidélité. La comparaison du texte est terminée ; les contrôles finaux restent à effectuer avant de considérer ce numéro comme un lot terminé.
+Le corps original `OEBPS/Text/index_split_058.xhtml` (SHA-256 `6a4334808ef5d5bfb1e9e67181c1db8e8febe3eefde3c38bd094422f881f9f90`) comporte 1 147 paragraphes non vides, tous comparés à la traduction. Le contrôle de l'original n'a détecté aucun texte hors paragraphe ; le seul bloc français supplémentaire relevé par l'alignement est le titre « Résumé des épisodes précédents ». La relecture a apporté 252 corrections ciblées, cinq corrections linguistiques finales et le rétablissement de 25 séparations de scènes.
+
+À l'indice 780, « Gas » a été compris comme une coquille pour « Gras », en accord avec le contexte ; ce point reste à examiner lors de la vérification de fidélité.
+
+Le contrôle LanguageTool a signalé 1 189 points, dont 1 079 orthographiques principalement liés aux noms propres ; les signalements pertinents ont été examinés sans application automatique. La compilation finale a réussi : 2 758 pages produites. Le rendu local correspond au texte Markdown bloc par bloc (1 148 blocs, 25 séparations), avec 658 paires de guillemets équilibrées ; SHA-256 du corps `0d18a793a4e92d2a19130de437b68a2d509b94844c0c9f4ecdbabcc66cad6e76`. La mise en ligne et son contrôle restent à effectuer.
