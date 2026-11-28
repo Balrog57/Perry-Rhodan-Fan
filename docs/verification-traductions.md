@@ -605,4 +605,4 @@ Le contrôle LanguageTool a signalé 1 189 points, dont 1 079 orthographiques pr
 
 ## Numéro 1236 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_060.xhtml` (SHA-256 `6fdf471edf6f9c816fd202081bd1ba5f7d74dfaa47ce8fcf8f300f26c7af1cdc`) comporte 949 paragraphes non vides. Les indices 0 à 739 ont été comparés à la traduction : 162 corrections ciblées et 13 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
+Le corps original `OEBPS/Text/index_split_060.xhtml` (SHA-256 `6fdf471edf6f9c816fd202081bd1ba5f7d74dfaa47ce8fcf8f300f26c7af1cdc`) comporte 949 paragraphes non vides. Les indices 0 à 819 ont été comparés à la traduction : 177 corrections ciblées et 13 séparations de scènes ont été préparées. À l’indice 774, la formule allemande « Geht euch nach! » a été interprétée à la lumière du contexte comme une invitation à suivre son reflet ; ce point reste à revoir lors de la vérification de fidélité. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
