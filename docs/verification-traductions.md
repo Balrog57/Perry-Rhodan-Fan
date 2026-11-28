@@ -594,3 +594,7 @@ Le corps original `OEBPS/Text/index_split_056.xhtml` (SHA-256 `7ed4084ae0d05f0fd
 Dans la liste de personnages, la source écrit « Plaget » alors que le récit utilise « Piaget » ; cette dernière graphie a été retenue. À l’indice 277, « Waise » semble être une coquille pour « Weise » ; le sens retenu est « de cette façon ». Ces deux points restent à examiner lors de la vérification approfondie de fidélité.
 
 Le contrôle LanguageTool a signalé 981 points, dont 827 orthographiques principalement liés aux noms propres ; les signalements pertinents ont été examinés sans appliquer de correction automatique. La compilation finale a réussi : 2 758 pages produites. Le rendu local correspond au texte Markdown bloc par bloc (815 blocs, 15 séparations), avec 415 paires de guillemets équilibrées ; SHA-256 du corps `ea7d89471ace86689af7447bc18db22d21a471e27b1a324293c22b43fc41a0e7`. La mise en ligne et son contrôle restent à effectuer.
+
+## Numéro 1235 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_058.xhtml` (SHA-256 `6a4334808ef5d5bfb1e9e67181c1db8e8febe3eefde3c38bd094422f881f9f90`) comporte 1 147 paragraphes non vides. Les indices 0 à 213 ont été comparés à la traduction : 60 corrections ciblées et 25 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
