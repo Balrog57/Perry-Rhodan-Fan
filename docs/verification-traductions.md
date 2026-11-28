@@ -570,3 +570,8 @@ Le corps original `OEBPS/Text/index_split_046.xhtml` (SHA-256 `15c0464853fc7e9c7
 ## Numéro 1230 : première vérification achevée
 
 Le corps original `OEBPS/Text/index_split_048.xhtml` (SHA-256 `d231c857f1c163080ce66ac811f43b21074392da11132a3ea15c693472e4e43d`) comporte 845 paragraphes non vides, y compris la liste des personnages dans un tableau. Les indices 0 à 844 ont été examinés en comparaison avec le français ; 382 corrections ciblées ont été préparées. Aucun paragraphe allemand ne reste sans correspondant, et l’original ne comporte pas de séparateur autonome. Les noms et désignations ont été harmonisés dans le roman ; les titres originaux sont conservés dans les métadonnées. LanguageTool a produit 1 550 signalements, dont 1 412 orthographiques liés en grande partie aux noms propres ; les autres ont été examinés et quatre corrections supplémentaires appliquées. La compilation complète a réussi (2 758 pages) et le rendu concorde bloc par bloc avec le Markdown : 845 blocs, aucune séparation autonome et 322 paires de guillemets équilibrées. SHA-256 du corps : `101e151e0b8cb7be953233277be5b5b37dbad73d026da19feac3a1276d52f202`.
+
+
+## Numéro 1231 : relecture détaillée achevée, contrôles finaux en cours
+
+Le corps original `OEBPS/Text/index_split_050.xhtml` (SHA-256 `9572ff0fcc43421fff7a3091b50e1427e56772a10e131c164eef0a2dc27afc04`) comporte 957 paragraphes non vides, y compris la liste des personnages dans un tableau. Les indices 0 à 956 ont été examinés en comparaison avec le français ; plus de 460 corrections ciblées ont été préparées. Aucun paragraphe allemand ne reste sans correspondant, et l’original ne comporte pas de séparateur autonome. Les contrôles finaux du français et du rendu restent à faire.
