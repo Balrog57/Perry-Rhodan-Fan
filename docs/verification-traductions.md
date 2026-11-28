@@ -602,3 +602,7 @@ Le corps original `OEBPS/Text/index_split_058.xhtml` (SHA-256 `6a4334808ef5d5bfb
 À l'indice 780, « Gas » a été compris comme une coquille pour « Gras », en accord avec le contexte ; ce point reste à examiner lors de la vérification de fidélité.
 
 Le contrôle LanguageTool a signalé 1 189 points, dont 1 079 orthographiques principalement liés aux noms propres ; les signalements pertinents ont été examinés sans application automatique. La compilation finale a réussi : 2 758 pages produites. Le rendu local correspond au texte Markdown bloc par bloc (1 148 blocs, 25 séparations), avec 658 paires de guillemets équilibrées ; SHA-256 du corps `0d18a793a4e92d2a19130de437b68a2d509b94844c0c9f4ecdbabcc66cad6e76`. La mise en ligne et son contrôle restent à effectuer.
+
+## Numéro 1236 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_060.xhtml` (SHA-256 `6fdf471edf6f9c816fd202081bd1ba5f7d74dfaa47ce8fcf8f300f26c7af1cdc`) comporte 949 paragraphes non vides. Les indices 0 à 119 ont été comparés à la traduction : 35 corrections ciblées et 13 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
