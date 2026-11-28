@@ -610,3 +610,7 @@ Le corps original `OEBPS/Text/index_split_060.xhtml` (SHA-256 `6fdf471edf6f9c816
 À l'indice 774, la formule allemande « Geht euch nach! » a été interprétée à la lumière du contexte comme une invitation à suivre son reflet ; ce point reste à revoir lors de la vérification de fidélité.
 
 Le contrôle LanguageTool a signalé 1 446 points, dont 1 317 orthographiques principalement liés aux noms propres ; les signalements pertinents ont été examinés sans application automatique. La compilation finale a réussi : 2 758 pages produites. Le rendu local correspond au texte Markdown bloc par bloc (948 blocs, 13 séparations), avec 634 paires de guillemets équilibrées ; SHA-256 du corps `87e40f4747d2e58d8f76e2bebb96e6729699b8a4b2a84fa41cc2f1000e4dc9ee`. La mise en ligne et son contrôle restent à effectuer.
+
+## Numéro 1237 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_062.xhtml` (SHA-256 `fe9e3a510edc4c56e161a7be54b32ec35c2296a6a067cc6034b3d4fa69e95106`) comporte 930 paragraphes non vides. Les indices 0 à 139 ont été comparés à la traduction : 35 corrections ciblées et 12 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
