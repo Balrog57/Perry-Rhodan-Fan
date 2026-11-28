@@ -597,4 +597,4 @@ Le contrôle LanguageTool a signalé 981 points, dont 827 orthographiques princi
 
 ## Numéro 1235 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_058.xhtml` (SHA-256 `6a4334808ef5d5bfb1e9e67181c1db8e8febe3eefde3c38bd094422f881f9f90`) comporte 1 147 paragraphes non vides. Les indices 0 à 333 ont été comparés à la traduction : 85 corrections ciblées et 25 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
+Le corps original `OEBPS/Text/index_split_058.xhtml` (SHA-256 `6a4334808ef5d5bfb1e9e67181c1db8e8febe3eefde3c38bd094422f881f9f90`) comporte 1 147 paragraphes non vides. Les indices 0 à 453 ont été comparés à la traduction : 109 corrections ciblées et 25 séparations de scènes ont été préparées. La suite et les contrôles finaux restent à examiner ; ce numéro ne constitue pas encore un lot terminé.
