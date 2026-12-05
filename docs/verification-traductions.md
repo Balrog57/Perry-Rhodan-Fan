@@ -681,4 +681,4 @@ La compilation a produit 2 758 pages ; les 933 blocs du rendu local corresponden
 
 ## Numéro 1249 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_090.xhtml` (SHA-256 `085bf729c269cb663cc2a7127eed2d235e33bb9a3b53a9222cf3c6a06886aefd`) comporte 864 paragraphes non vides et 916 éléments `p`. Les indices 0 à 434 ont été comparés et corrigés ; cinq séparateurs de scène ont été rétablis.
+Le corps original `OEBPS/Text/index_split_090.xhtml` (SHA-256 `085bf729c269cb663cc2a7127eed2d235e33bb9a3b53a9222cf3c6a06886aefd`) comporte 864 paragraphes non vides et 916 éléments `p`. Les indices 0 à 474 ont été comparés et corrigés ; cinq séparateurs de scène ont été rétablis.
