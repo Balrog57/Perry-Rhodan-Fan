@@ -689,4 +689,4 @@ La compilation a produit 2 758 pages ; les 865 blocs du rendu local corresponden
 
 ## Numéro 1250 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_092.xhtml` (SHA-256 `6fda5344dfad5a7aeb301711cb49a22479c1593bb0fc856c0989ff8705ab339d`) comporte 776 paragraphes non vides et 808 éléments `p`. Les indices 0 à 479 ont été comparés et corrigés. À l’indice 111, l’unité manque dans le texte original après « 2,8 millions » ; la traduction existante indique des années-lumière, lecture à vérifier en fidélité.
+Le corps original `OEBPS/Text/index_split_092.xhtml` (SHA-256 `6fda5344dfad5a7aeb301711cb49a22479c1593bb0fc856c0989ff8705ab339d`) comporte 776 paragraphes non vides et 808 éléments `p`. Les indices 0 à 579 ont été comparés et corrigés. À l’indice 111, l’unité manque dans le texte original après « 2,8 millions » ; la traduction existante indique des années-lumière, lecture à vérifier en fidélité.
