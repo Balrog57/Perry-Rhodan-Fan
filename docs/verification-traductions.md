@@ -678,3 +678,7 @@ Au paragraphe 833, « Laren » dans l’original est lu comme Larch, identifié 
 LanguageTool local : 1 101 signalements sur le corps de SHA-256 `5d456a296e99a99b2e52de47885894731527a79b2ebcf38c9c6782aca5258f10` ; 958 orthographiques, surtout des noms et termes fictifs, et 143 autres. Les résultats ont été triés et les erreurs utiles corrigées. Le résultat est conservé dans `pr-languagetool-20261127/1248.json` du dossier temporaire local.
 
 La compilation a produit 2 758 pages ; les 933 blocs du rendu local correspondent au texte corrigé, avec sept séparateurs de scène. Les 680 paires de guillemets sont équilibrées. SHA-256 du corps final : `07ec7bca9a0976b66043ec7ea1e03d2134c3cb399ac4674600e6b9f7bbb1ffcf`. La vérification approfondie de fidélité reste une étape distincte.
+
+## Numéro 1249 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_090.xhtml` (SHA-256 `085bf729c269cb663cc2a7127eed2d235e33bb9a3b53a9222cf3c6a06886aefd`) comporte 864 paragraphes non vides et 916 éléments `p`. Les indices 0 à 194 ont été comparés et corrigés ; trois séparateurs de scène ont été rétablis.
