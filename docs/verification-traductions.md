@@ -653,4 +653,4 @@ Le corps original `OEBPS/Text/index_split_078.xhtml` (SHA-256 `137556b887d993e98
 
 ## Numéro 1245 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_080.xhtml` (SHA-256 `9a85ba2f216b5b013d3ea30c6f40f7e4dd84f108a5ac14256f19c288cd2df392`) comporte 708 paragraphes non vides. Les indices 0 à 479 ont été comparés et corrigés ; 16 séparateurs de scènes ont été rétablis. À l’indice 121, « Fredp » est lu comme Fredo. À l’indice 281, « Nachors » semble désigner Nannor selon le contexte : cette correction probable devra être revue lors du contrôle de fidélité. La relecture se poursuit.
+Le corps original `OEBPS/Text/index_split_080.xhtml` (SHA-256 `9a85ba2f216b5b013d3ea30c6f40f7e4dd84f108a5ac14256f19c288cd2df392`) comporte 708 paragraphes non vides. Les indices 0 à 619 ont été comparés et corrigés ; 21 séparateurs de scènes ont été rétablis. À l’indice 121, « Fredp » est lu comme Fredo. À l’indice 281, « Nachors » semble désigner Nannor selon le contexte : cette correction probable devra être revue lors du contrôle de fidélité. La relecture se poursuit.
