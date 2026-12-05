@@ -694,3 +694,7 @@ Le corps original `OEBPS/Text/index_split_092.xhtml` (SHA-256 `6fda5344dfad5a7ae
 LanguageTool local : 1 159 signalements sur le corps de SHA-256 `e5204971f561ed9ef60718b86240f12f506040c7e3242be46290a8b61c504544` ; 1 010 orthographiques, surtout des noms et termes fictifs, et 149 autres. Les résultats ont été triés et les erreurs utiles corrigées. Le résultat est conservé dans `pr-languagetool-20261127/1250.json` du dossier temporaire local.
 
 La compilation a produit 2 758 pages ; les 777 blocs du rendu local correspondent au texte corrigé. Aucun séparateur de scène n’est présent dans l’original ; les 228 paires de guillemets sont équilibrées. SHA-256 du corps final : `eb97dc70adaa65d4a9c91ee463b70ce53ecb7cbc36f58c90472a329bd65741bc`. La vérification approfondie de fidélité reste une étape distincte.
+
+## Numéro 1251 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_094.xhtml` (SHA-256 `b88bde4adcf36cfb5af043a1433a6b784337960f43c0a748acb9fe121e6d9545`) comporte 947 paragraphes non vides et 1 008 éléments `p`. Les indices 0 à 355 ont été comparés et corrigés ; le titre manquant et quatre séparateurs de scène ont été rétablis.
