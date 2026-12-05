@@ -687,6 +687,10 @@ LanguageTool local : 1 208 signalements sur le corps de SHA-256 `bfd95ddef80737f
 
 La compilation a produit 2 758 pages ; les 865 blocs du rendu local correspondent au texte corrigé, avec onze séparateurs de scène. Les 652 paires de guillemets sont équilibrées. SHA-256 du corps final : `d08eef73be4da4e77be92f7bdb27ae2f708cc505370c67c3b38a2abc06283940`. La vérification approfondie de fidélité reste une étape distincte.
 
-## Numéro 1250 : relecture détaillée en cours
+## Numéro 1250 : première phase vérifiée
 
-Le corps original `OEBPS/Text/index_split_092.xhtml` (SHA-256 `6fda5344dfad5a7aeb301711cb49a22479c1593bb0fc856c0989ff8705ab339d`) comporte 776 paragraphes non vides et 808 éléments `p`. Les indices 0 à 679 ont été comparés et corrigés. À l’indice 111, l’unité manque dans le texte original après « 2,8 millions » ; la traduction existante indique des années-lumière, lecture à vérifier en fidélité.
+Le corps original `OEBPS/Text/index_split_092.xhtml` (SHA-256 `6fda5344dfad5a7aeb301711cb49a22479c1593bb0fc856c0989ff8705ab339d`) comporte 776 paragraphes non vides et 808 éléments `p`. Les indices 0 à 775 ont été comparés et corrigés. À l’indice 111, l’unité manque dans le texte original après « 2,8 millions » ; la traduction existante indique des années-lumière, lecture à vérifier en fidélité.
+
+LanguageTool local : 1 159 signalements sur le corps de SHA-256 `e5204971f561ed9ef60718b86240f12f506040c7e3242be46290a8b61c504544` ; 1 010 orthographiques, surtout des noms et termes fictifs, et 149 autres. Les résultats ont été triés et les erreurs utiles corrigées. Le résultat est conservé dans `pr-languagetool-20261127/1250.json` du dossier temporaire local.
+
+La compilation a produit 2 758 pages ; les 777 blocs du rendu local correspondent au texte corrigé. Aucun séparateur de scène n’est présent dans l’original ; les 228 paires de guillemets sont équilibrées. SHA-256 du corps final : `eb97dc70adaa65d4a9c91ee463b70ce53ecb7cbc36f58c90472a329bd65741bc`. La vérification approfondie de fidélité reste une étape distincte.
