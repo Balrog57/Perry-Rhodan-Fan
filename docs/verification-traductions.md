@@ -667,4 +667,6 @@ Le corps original `OEBPS/Text/index_split_084.xhtml` (SHA-256 `d3afd49824759a2b2
 
 ## Numéro 1248 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_086.xhtml` (SHA-256 `1961940828568ecb8ed1d20744f44450457b4777c616fa62748391948f4dc635`) comporte 933 paragraphes non vides et 975 éléments `p`, sans texte non blanc hors paragraphe. Les indices 0 à 474 ont été comparés et corrigés ; les quatre premiers séparateurs de scène ont été rétablis. Aux indices 149–150, le texte original attribue deux répliques successives à Calt malgré une alternance possible avec Caglamas : attribution conservée et à revoir lors de la vérification de fidélité.
+Le corps original `OEBPS/Text/index_split_086.xhtml` (SHA-256 `1961940828568ecb8ed1d20744f44450457b4777c616fa62748391948f4dc635`) comporte 933 paragraphes non vides et 975 éléments `p`, sans texte non blanc hors paragraphe. Les indices 0 à 599 ont été comparés et corrigés ; les cinq premiers séparateurs de scène ont été rétablis. Aux indices 149–150, le texte original attribue deux répliques successives à Calt malgré une alternance possible avec Caglamas : attribution conservée et à revoir lors de la vérification de fidélité.
+
+Au paragraphe 510, le terme original « Terminatoren » a été harmonisé avec les Exterminateurs présents dans le contexte ; à vérifier lors de la passe de fidélité. Le terme fictif « boogen », expliqué comme intraduisible dans le récit, est conservé.
