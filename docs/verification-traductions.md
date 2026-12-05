@@ -686,3 +686,7 @@ Le corps original `OEBPS/Text/index_split_090.xhtml` (SHA-256 `085bf729c269cb663
 LanguageTool local : 1 208 signalements sur le corps de SHA-256 `bfd95ddef80737f5b269bef9cf3b539c2ea4f3065f08c13e7d42cc2f26d92d8d` ; 1 072 orthographiques, surtout des noms et termes fictifs, et 136 autres. Les résultats ont été triés et les erreurs utiles corrigées. Le résultat est conservé dans `pr-languagetool-20261127/1249.json` du dossier temporaire local.
 
 La compilation a produit 2 758 pages ; les 865 blocs du rendu local correspondent au texte corrigé, avec onze séparateurs de scène. Les 652 paires de guillemets sont équilibrées. SHA-256 du corps final : `d08eef73be4da4e77be92f7bdb27ae2f708cc505370c67c3b38a2abc06283940`. La vérification approfondie de fidélité reste une étape distincte.
+
+## Numéro 1250 : relecture détaillée en cours
+
+Le corps original `OEBPS/Text/index_split_092.xhtml` (SHA-256 `6fda5344dfad5a7aeb301711cb49a22479c1593bb0fc856c0989ff8705ab339d`) comporte 776 paragraphes non vides et 808 éléments `p`. Les indices 0 à 239 ont été comparés et corrigés. À l’indice 111, l’unité manque dans le texte original après « 2,8 millions » ; la traduction existante indique des années-lumière, lecture à vérifier en fidélité.
