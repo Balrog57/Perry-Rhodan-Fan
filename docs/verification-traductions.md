@@ -679,6 +679,10 @@ LanguageTool local : 1 101 signalements sur le corps de SHA-256 `5d456a296e99a99
 
 La compilation a produit 2 758 pages ; les 933 blocs du rendu local correspondent au texte corrigé, avec sept séparateurs de scène. Les 680 paires de guillemets sont équilibrées. SHA-256 du corps final : `07ec7bca9a0976b66043ec7ea1e03d2134c3cb399ac4674600e6b9f7bbb1ffcf`. La vérification approfondie de fidélité reste une étape distincte.
 
-## Numéro 1249 : relecture détaillée en cours
+## Numéro 1249 : première phase vérifiée
 
 Le corps original `OEBPS/Text/index_split_090.xhtml` (SHA-256 `085bf729c269cb663cc2a7127eed2d235e33bb9a3b53a9222cf3c6a06886aefd`) comporte 864 paragraphes non vides et 916 éléments `p`. Les indices 0 à 863 ont été comparés et corrigés ; onze séparateurs de scène ont été rétablis.
+
+LanguageTool local : 1 208 signalements sur le corps de SHA-256 `bfd95ddef80737f5b269bef9cf3b539c2ea4f3065f08c13e7d42cc2f26d92d8d` ; 1 072 orthographiques, surtout des noms et termes fictifs, et 136 autres. Les résultats ont été triés et les erreurs utiles corrigées. Le résultat est conservé dans `pr-languagetool-20261127/1249.json` du dossier temporaire local.
+
+La compilation a produit 2 758 pages ; les 865 blocs du rendu local correspondent au texte corrigé, avec onze séparateurs de scène. Les 652 paires de guillemets sont équilibrées. SHA-256 du corps final : `d08eef73be4da4e77be92f7bdb27ae2f708cc505370c67c3b38a2abc06283940`. La vérification approfondie de fidélité reste une étape distincte.
