@@ -764,4 +764,4 @@ LanguageTool local a produit 1 614 signalements, dont 1 490 orthographiques en m
 
 ## Numéro 1264 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_122.xhtml` (SHA-256 `e1892ba74472c5f41dca10fc86e21749a3d34ee53dbb14a92f49eff5cbb243ec`) comporte 742 paragraphes non vides. Les indices 0 à 334 ont été comparés et corrigés ; un séparateur de scène a été rétabli. Les signes aux indices 74 et 290 coupent une phrase et celles-ci ont été réunies. La suite, les contrôles et la compilation restent à effectuer. L’alignement est conservé dans `pr-align-1260-1264/1264.json` du dossier temporaire.
+Le corps original `OEBPS/Text/index_split_122.xhtml` (SHA-256 `e1892ba74472c5f41dca10fc86e21749a3d34ee53dbb14a92f49eff5cbb243ec`) comporte 742 paragraphes non vides. Les indices 0 à 513 ont été comparés et corrigés ; deux séparateurs de scène ont été rétablis. Les signes aux indices 74 et 290 coupent une phrase et celles-ci ont été réunies. La suite, les contrôles et la compilation restent à effectuer. L’alignement est conservé dans `pr-align-1260-1264/1264.json` du dossier temporaire.
