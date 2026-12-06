@@ -808,4 +808,4 @@ Le corps original `OEBPS/Text/index_split_140.xhtml` (SHA-256 `50ce8ec705f25faa7
 
 ## Numéro 1273 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_142.xhtml` (SHA-256 `0c4843e0035c967f01508b88348808aa3537c5a629b72e38c468690738e2ff44`) comporte 944 paragraphes non vides. Les indices 0 à 280 ont été comparés et corrigés ; les huit séparateurs de scène ont été rétablis aux indices 201, 448, 565, 587, 763, 832, 848 et 884. La suite de la relecture et les contrôles restent à effectuer. L’alignement est conservé dans `pr-align-1265-1269/1273.json` du dossier temporaire.
+Le corps original `OEBPS/Text/index_split_142.xhtml` (SHA-256 `0c4843e0035c967f01508b88348808aa3537c5a629b72e38c468690738e2ff44`) comporte 944 paragraphes non vides. Les indices 0 à 630 ont été comparés et corrigés ; deux passages remplacés par des doublons ont été rétablis aux indices 289 et 413 ; les huit séparateurs de scène ont été rétablis aux indices 201, 448, 565, 587, 763, 832, 848 et 884. La suite de la relecture et les contrôles restent à effectuer. L’alignement est conservé dans `pr-align-1265-1269/1273.json` du dossier temporaire.
