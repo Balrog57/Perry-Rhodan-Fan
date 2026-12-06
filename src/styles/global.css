@@ -1,6 +1,11 @@
 @import "tailwindcss";
 @source not "../content/chapitres";
 
+.reader-text ol {
+  list-style-type: decimal;
+  padding-inline-start: 1.5em;
+}
+
 @theme {
   --font-sans: 'Inter', system-ui, sans-serif;
 }
