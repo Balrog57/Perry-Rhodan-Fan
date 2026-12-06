@@ -717,4 +717,4 @@ Le corps original `OEBPS/Text/index_split_100.xhtml` (SHA-256 `bfa0fb933c1d94adb
 
 ## Numéro 1255 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_102.xhtml` (SHA-256 `162bd70b0069a0cc611aae65e49c236e195fba0c1adbcf691823f62d7d74fed0`) comporte 539 paragraphes non vides. Les indices 0 à 464 ont été comparés et corrigés ; neuf séparateurs de scènes ont été rétablis et un titre de chapitre a été séparé du texte. Relecture, contrôles et compilation restent en cours. L’alignement est conservé dans le dossier temporaire `pr-align-1255-1259/1255.json`.
+Le corps original `OEBPS/Text/index_split_102.xhtml` (SHA-256 `162bd70b0069a0cc611aae65e49c236e195fba0c1adbcf691823f62d7d74fed0`) comporte 539 paragraphes non vides. Les indices 0 à 538 ont été comparés et corrigés ; dix séparateurs de scènes ont été rétablis et un titre de chapitre a été séparé du texte. Relecture, contrôles et compilation restent en cours. L’alignement est conservé dans le dossier temporaire `pr-align-1255-1259/1255.json`.
