@@ -732,4 +732,4 @@ Le corps original `OEBPS/Text/index_split_106.xhtml` (SHA-256 `40a859eba2b25deff
 
 ## Numéro 1258 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_108.xhtml` (SHA-256 `f45da7cdbb9455a024efd32971bd9776c9dc82080dcfb5849e11baa972093ed1`) comporte 1 005 paragraphes non vides. Les indices 0 à 274 ont été comparés et corrigés ; cinq séparateurs de scènes ont été rétablis. La suite, les contrôles et la compilation restent à effectuer. L’alignement est conservé dans le dossier temporaire `pr-align-1255-1259/1258.json`.
+Le corps original `OEBPS/Text/index_split_108.xhtml` (SHA-256 `f45da7cdbb9455a024efd32971bd9776c9dc82080dcfb5849e11baa972093ed1`) comporte 1 005 paragraphes non vides. Les indices 0 à 399 ont été comparés et corrigés ; six séparateurs de scènes ont été rétablis. La fréquence donnée à l’indice 350 est incohérente avec la longueur d’onde dans la source ; elle est conservée pour examen ultérieur. La suite, les contrôles et la compilation restent à effectuer. L’alignement est conservé dans le dossier temporaire `pr-align-1255-1259/1258.json`.
