@@ -771,4 +771,4 @@ LanguageTool local a produit 1 084 signalements, dont 1 017 orthographiques en m
 
 ## Numéro 1265 : relecture détaillée en cours
 
-Le corps original `OEBPS/Text/index_split_124.xhtml` (SHA-256 `b3a2abf21983347d2643427e5b9e93eeb2859ae676e7b72baf799c7ed9e31237`) comporte 712 paragraphes non vides. Les indices 0 à 179 ont été comparés et corrigés. La suite, les contrôles et la compilation restent à effectuer. L’alignement est conservé dans `pr-align-1265-1269/1265.json` du dossier temporaire.
+Le corps original `OEBPS/Text/index_split_124.xhtml` (SHA-256 `b3a2abf21983347d2643427e5b9e93eeb2859ae676e7b72baf799c7ed9e31237`) comporte 712 paragraphes non vides. Les indices 0 à 329 ont été comparés et corrigés. La suite, les contrôles et la compilation restent à effectuer. L’alignement est conservé dans `pr-align-1265-1269/1265.json` du dossier temporaire.
