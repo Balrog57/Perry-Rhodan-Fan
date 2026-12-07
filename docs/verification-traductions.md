@@ -1574,3 +1574,12 @@ Le corps original `OEBPS/Text/index_split_058.xhtml` du recueil 1350–1399 (SHA
 Plusieurs incohérences de la source sont conservées et restent à éclaircir : à l’indice 26 la date du 12 octobre contredit le contexte de décembre ; à l’indice 29 l’étendue de 35 heures-lumière est suivie d’un trajet de 35 années-lumière, tandis que l’indice 116 parle de 36 heures-lumière ; à l’indice 69 le troisième tiers de Hangay contraste avec le troisième quart mentionné ailleurs.
 
 LanguageTool a produit 1 689 signalements sur une version préparatoire, dont 1 575 orthographiques principalement liés aux noms propres et aux termes de la série ; ses alertes ont guidé des corrections supplémentaires, sans prouver l’absence d’erreur. Les 730 paires de guillemets sont équilibrées sans imbrication. Le rendu Markdown contient 745 blocs et trois séparateurs ; la compilation du site a réussi et le rendu généré correspond au Markdown. SHA-256 du corps français : `ebb711459bbb20c8884cb11c8a61527f5fb4336190416fac6b76ae197d48f2e4`. La vérification approfondie de fidélité reste une seconde étape.
+
+
+## Numéro 1387 : première vérification terminée
+
+Le corps original `OEBPS/Text/index_split_060.xhtml` du recueil 1350–1399 (SHA-256 `9ca5049ae1a3f6bc47aa38723896edef2d22306aeceb1fc9b8a35fcb5d1dfcb7`) compte 350 paragraphes non vides. Les indices 0 à 349 ont été comparés et corrigés : langue, passages étrangers, omissions, nombres, négations, attributions et contresens. Le prologue, l’épilogue et les onze séparateurs de scène sont présents. Aux indices 14–15, le « troisième tiers » a été compris comme le troisième quart d’après le contexte ; à l’indice 282, « Fehden » a été compris comme une désignation de félidé.
+
+Les indices 195 et 287 présentent des phrases allemandes tronquées : la question sur les grelots et l’observation sur le comportement d’Oogh ont été reconstituées d’après le contexte, sans certitude. Ces passages restent à vérifier sur un original plus complet.
+
+LanguageTool a produit 1 325 signalements sur une version préparatoire, dont 1 179 orthographiques principalement liés aux noms propres et aux termes de la série ; ses alertes ont guidé des corrections supplémentaires, sans prouver l’absence d’erreur. Les 812 paires de guillemets sont équilibrées sans imbrication. Le rendu Markdown contient 352 blocs et onze séparateurs ; compilation et comparaison du rendu généré en attente. SHA-256 du corps français : `38ce53260e81474b97cbb2cf7ca2cd88f2623c7c93cf5a14b456f0cc6b320240`. La vérification approfondie de fidélité reste une seconde étape.
