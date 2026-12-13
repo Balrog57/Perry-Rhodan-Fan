@@ -1590,3 +1590,10 @@ LanguageTool a produit 1 325 signalements sur une version préparatoire, dont 1 
 Le corps original `OEBPS/Text/index_split_062.xhtml` du recueil 1350–1399 (SHA-256 `b87e39770781561baea08c5a9f8129160a65a0d995ae311f9e40c1eacb167728`) compte 544 paragraphes non vides. Les indices 0 à 543 ont été comparés et corrigés : allemand résiduel, omissions, dates, distances, négations, attributions, dialogues et formulations défectueuses. Les huit numéros de chapitre et les neuf séparateurs de scène sont présents. Les variantes de la source Aarun val Zhian et Aarun val Zhlan ont été harmonisées selon la liste des personnages, sous la forme Zhlan ; cette graphie reste à confirmer.
 
 LanguageTool a produit 1 315 signalements sur une version préparatoire, dont 1 197 orthographiques principalement liés aux noms propres et aux termes de la série ; ses alertes ont guidé des corrections supplémentaires, sans prouver l’absence d’erreur. Les 536 paires de guillemets sont équilibrées sans imbrication. Le rendu Markdown contient 543 blocs et neuf séparateurs ; la compilation du site a réussi et le rendu généré correspond au Markdown. SHA-256 du corps français : `8bb758b735d670dac96ee76eec5dcac0b0d3e442b19c7fb31b28321813011d92`. La vérification approfondie de fidélité reste une seconde étape.
+
+
+## Numéro 1389 — première vérification
+
+Les 695 paragraphes (indices 0 à 694) du texte allemand ont été comparés. Source du recueil 1350–1399, `OEBPS/Text/index_split_066.xhtml`, SHA-256 `66cd21d9c5f1780ae63b77ab74157a4787d2e8c53fb3462aa852f572a8f7db08`. Corrections de négations, d’attributions, d’omissions et de formulations défectueuses. À l’indice 349, le repère « Bild 2 » renvoie à une illustration qui reste à vérifier.
+
+Le rendu Markdown compte 695 blocs, huit numéros de chapitre et cinq séparateurs de scène. Les 846 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `d12c77a93f5901a120fbdbcb62a0c59cd86a1abe49c97596b255e8eb74d1fc83`. Compilation et vérification de la page en cours.
