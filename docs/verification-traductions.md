@@ -1597,3 +1597,12 @@ LanguageTool a produit 1 315 signalements sur une version préparatoire, dont 1 
 Les 695 paragraphes (indices 0 à 694) du texte allemand ont été comparés. Source du recueil 1350–1399, `OEBPS/Text/index_split_066.xhtml`, SHA-256 `66cd21d9c5f1780ae63b77ab74157a4787d2e8c53fb3462aa852f572a8f7db08`. Corrections de négations, d’attributions, d’omissions et de formulations défectueuses. À l’indice 349, le repère « Bild 2 » renvoie à une illustration qui reste à vérifier.
 
 Le rendu Markdown compte 695 blocs, huit numéros de chapitre et cinq séparateurs de scène. Les 846 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `d12c77a93f5901a120fbdbcb62a0c59cd86a1abe49c97596b255e8eb74d1fc83`. Compilation réussie. Les 695 blocs de la page générée correspondent au Markdown.
+
+
+## Numéro 1390 — première vérification
+
+Les 712 paragraphes (indices 0 à 711) de l’original ont été comparés. Source du recueil 1350–1399, `OEBPS/Text/index_split_068.xhtml`, SHA-256 `8d8123ffc1ec5fdb30910fad4bb824a99caf2786ee90566ff36de6d6d4e4cbfa`. Corrections de passages étrangers, d’omissions, de contresens, d’attributions et de quantités. Les lectures « DOEIFER » (indice 283) et « ESTAETU » (518) ont été corrigées en DORIFER et ESTARTU. À l’indice 603, « lagen » a été compris comme « Tagen » d’après le contexte, lecture à confirmer sur une autre édition.
+
+Le rendu Markdown compte 713 blocs, dont sept numéros de section et cinq séparateurs de scène. Les 614 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `502eb7abc78a6af36fda92730b5a359e242a581dbe54f46f33b1a6b9a1369dc4`.
+
+LanguageTool a relevé 1 655 signalements sur la version préparatoire, dont 1 532 orthographiques. Les signalements ont servi à corriger des erreurs de langue repérées avant publication.
