@@ -31,17 +31,19 @@ const allCycles = await getCollection('cycles');
 const itemCycle = allCycles.find(c => c.data.cycleNumber === item.data.cycleNumber);
 const itemCycleName = itemCycle ? itemCycle.data.title : null;
 
-const sameCollection = collection === 'tomes'
-  ? await getCollection('tomes')
-  : await getChapitres();
-
+const sameCollection = isChapitre ? await getChapitres() : await getCollection('tomes');
 const cycleItems = sameCollection
   .filter(ch => ch.data.cycleNumber === item.data.cycleNumber)
   .sort((a, b) => a.data.chapterNumber - b.data.chapterNumber);
 
 const currentIndex = cycleItems.findIndex(ch => ch.id === item.id);
-const prevItem = currentIndex > 0 ? cycleItems[currentIndex - 1] : null;
-const nextItem = currentIndex < cycleItems.length - 1 ? cycleItems[currentIndex + 1] : null;
+const chapterNumber = item.data.chapterNumber;
+const prevItem = cycleItems[currentIndex - 1] ?? (isChapitre
+  ? sameCollection.find(ch => ch.data.chapterNumber === chapterNumber - 1)
+  : null);
+const nextItem = cycleItems[currentIndex + 1] ?? (isChapitre
+  ? sameCollection.find(ch => ch.data.chapterNumber === chapterNumber + 1)
+  : null);
 ---
 
 <Layout title={`${item.data.title} - Perry Rhodan Fan`}>
