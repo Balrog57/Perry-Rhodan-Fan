@@ -1606,3 +1606,11 @@ Les 712 paragraphes (indices 0 à 711) de l’original ont été comparés. Sour
 Le rendu Markdown compte 713 blocs, dont sept numéros de section et cinq séparateurs de scène. Les 614 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `502eb7abc78a6af36fda92730b5a359e242a581dbe54f46f33b1a6b9a1369dc4`.
 
 LanguageTool a relevé 1 655 signalements sur la version préparatoire, dont 1 532 orthographiques. Les signalements ont servi à corriger des erreurs de langue repérées avant publication.
+
+## Numéro 1391 — première vérification
+
+Les 712 paragraphes de l’original (indices 0 à 711) ont été comparés. Source du recueil 1350–1399, `OEBPS/Text/index_split_070.xhtml`, SHA-256 `6125db95b224c46807e76eb7fd72926fdbe37c8b39587d3da7e73122fc3521f4`. Corrections de passages étrangers, de négations, d’attributions et de termes récurrents. Le rappel de Cheobad a été recoupé avec le texte français du numéro 1378.
+
+Le XHTML passe de la section 6 à la section 8. La numérotation a été conservée et l’absence du repère 7 reste à vérifier sur une autre édition. Le changement de scène abrupt de l’indice 537 a été marqué par un saut de paragraphe, sans ajout de texte. La phrase allemande à l’indice 699 paraît lacunaire et a été rendue d’après le contexte. Dans le message de l’indice 412, `KÜBERWACHT` a été lu comme `K ÜBERWACHT`, ce que confirme l’indice 457. La graphie « Knur » à l’indice 553 a été interprétée comme renvoyant à K. Les fragments brouillés antérieurs sont reproduits tels quels.
+
+Le rendu Markdown compte 714 blocs, dont sept numéros de section et onze séparateurs de scène. Les 657 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `1405633529904c365b3ae2e4b2a32c79d487b1ac232ca5163857cc2ad8719fb2`.
