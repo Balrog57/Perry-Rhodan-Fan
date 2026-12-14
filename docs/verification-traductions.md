@@ -1630,3 +1630,11 @@ Les 547 paragraphes non vides de l’original (indices 0 à 546) ont été compa
 La mention « Bild 2 » de l’indice 159 n’a pas été intégrée au récit. Le XHTML ne comporte aucune image et l’illustration reste à vérifier sur une autre édition. À l’indice 232, l’auteur du premier cri reste indéterminé dans la traduction, car le passage alterne les références à Gucky et à Bully. À l’indice 442, le détail des trois formations est ambigu. Le total de 10 000 vaisseaux supplémentaires est cohérent avec le total approximatif de l’indice précédent et avec l’addition des nombres donnés dans l’original. Les traductions des noms du Pisteur du foyer et du Lecteur des étoiles de métal restent à recouper.
 
 Le rendu Markdown compte 547 blocs, dont six numéros de section et douze séparateurs de scène. Les 411 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `db190fbc35bdd2bcd5b6d6af6af11a39119552cc81c271d6cefeec06f189b747`.
+
+## Numéro 1394 — première vérification
+
+Les 820 blocs non vides de l’original ont été comparés (indices 0 à 819). Source du recueil 1350–1399, `OEBPS/Text/index_split_076.xhtml`, SHA-256 `ef01272ba6e019029c7aa98c028919b8e4fba63ced33bc9aba21d95aab2c716c`. Les sept coupures de scène ont été rétablies (indices 43, 130, 220, 248, 459, 609 et 713). Le titre français du résumé, déjà présent sur le site, a été conservé. Le texte a été corrigé jusqu’à la mention finale. Les corrections comprennent des omissions internes, des attributions de répliques, des noms, des coquilles et des restes d’allemand.
+
+Les mentions « Bild 2 », « Bild 3 » et « Bild 4 » sont insérées dans les phrases du XHTML, qui ne comporte aucune image. Elles ont été écartées du récit et les illustrations restent à vérifier dans une autre édition. À l’indice 283, la source passe de Tostan à un pronom féminin. L’action suivante a été attribuée à Iruna d’après le contexte. Les choix terminologiques pour « Sana » et « Chevalier de l’Abîme » restent à recouper.
+
+Le rendu Markdown compte 821 blocs, dont dix numéros de section et sept séparateurs de scène. Les 432 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `203423e16a5288f79fa6e189d0b436ecc09ba78bd0ecab26005ec715674902ce`.
