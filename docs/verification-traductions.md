@@ -1638,3 +1638,11 @@ Les 820 blocs non vides de l’original ont été comparés (indices 0 à 819). 
 Les mentions « Bild 2 », « Bild 3 » et « Bild 4 » sont insérées dans les phrases du XHTML, qui ne comporte aucune image. Elles ont été écartées du récit et les illustrations restent à vérifier dans une autre édition. À l’indice 283, la source passe de Tostan à un pronom féminin. L’action suivante a été attribuée à Iruna d’après le contexte. Les choix terminologiques pour « Sana » et « Chevalier de l’Abîme » restent à recouper.
 
 Le rendu Markdown compte 821 blocs, dont dix numéros de section et sept séparateurs de scène. Les 432 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `203423e16a5288f79fa6e189d0b436ecc09ba78bd0ecab26005ec715674902ce`.
+
+## Numéro 1395 — première vérification
+
+Les 711 blocs non vides de l’original ont été comparés (indices 0 à 710). Source du recueil 1350–1399, `OEBPS/Text/index_split_078.xhtml`, SHA-256 `cbef2dc7ff03ecb5ca1fe8998f90b7408a7a06d891a62dc318c41e12ad8a40b2`. Les quatorze coupures de scène ont été rétablies (indices 45, 75, 109, 153, 197, 220, 267, 324, 459, 500, 550, 586, 595 et 638). Le seul ajout français de l’alignement est le titre du résumé, déjà présent sur le site. Les corrections couvrent notamment les résidus allemands, les sigles, les négations inversées, les attributions et les passages techniques.
+
+À l’indice 101, le remerciement adressé à Alex a été attribué à Deighton à partir du contexte. La formulation de l’indice 355 a été interprétée d’après la phrase suivante sur les reflets énergétiques. À l’indice 395, la présence de la CHETUMAL dans la liste des vaisseaux pris pour cible est conservée malgré son départ en reconnaissance. À l’indice 522, la mention de la BELEM est conservée malgré le contexte de la panne de la BOGOTA. La graphie « Surprise 111 » de l’indice 675 a été corrigée en « Surprise III ». Les noms Nansar et Anansar et les valeurs numériques du texte source sont conservés. Le nom français du Six Maléfique reste à recouper.
+
+Le rendu Markdown compte 714 blocs, sept numéros de section, quatorze séparateurs de scène et une liste de huit points pour le rapport du LPV. Les 390 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `fa79b6dce7bea6b9cf7c081f187d5902858774b7c766163e40bca5b37821a422`.
