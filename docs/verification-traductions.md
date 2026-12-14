@@ -1622,3 +1622,11 @@ Les 752 paragraphes non vides de l’original (indices 0 à 751) ont été compa
 L’original désigne la vedette par « TC-J 1 » à l’indice 378 et par « TS-J 1 » à ses quatre mentions ultérieures. Le français harmonise en « TS-J 1 ». La mention « Bild 2 » à l’indice 604 a été écartée du récit : le XHTML consulté ne contient aucune balise d’image, et l’illustration reste à vérifier sur une autre édition. Les termes « système de couplage para » et « décrochage » (manœuvre ATG) restent à recouper lors de la passe de fidélité.
 
 Le rendu Markdown compte 752 blocs, dont neuf numéros de section et trois séparateurs de scène. Les 398 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `29267a5f6eab8d6fc9f66584fe5ce4826db202d0a7bc54d10acaaf6259ceac79`.
+
+## Numéro 1393 — première vérification
+
+Les 547 paragraphes non vides de l’original (indices 0 à 546) ont été comparés. Source du recueil 1350–1399, `OEBPS/Text/index_split_074.xhtml`, SHA-256 `8fd1ace7252105e156a3dc3c0474553afdfb027b86670ade6db834b7bf1db05d`. Les douze séparateurs de l’original ont été rétablis. Corrections d’omissions internes, de contresens, d’attributions, de dialogues et de chiffres. La date du 30 novembre 447, scindée dans le XHTML, a été réunie.
+
+La mention « Bild 2 » de l’indice 159 n’a pas été intégrée au récit. Le XHTML ne comporte aucune image et l’illustration reste à vérifier sur une autre édition. À l’indice 232, l’auteur du premier cri reste indéterminé dans la traduction, car le passage alterne les références à Gucky et à Bully. À l’indice 442, le détail des trois formations est ambigu. Le total de 10 000 vaisseaux supplémentaires est cohérent avec le total approximatif de l’indice précédent et avec l’addition des nombres donnés dans l’original. Les traductions des noms du Pisteur du foyer et du Lecteur des étoiles de métal restent à recouper.
+
+Le rendu Markdown compte 547 blocs, dont six numéros de section et douze séparateurs de scène. Les 411 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `db190fbc35bdd2bcd5b6d6af6af11a39119552cc81c271d6cefeec06f189b747`.
