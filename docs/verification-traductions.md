@@ -1614,3 +1614,11 @@ Les 712 paragraphes de l’original (indices 0 à 711) ont été comparés. Sour
 Le XHTML passe de la section 6 à la section 8. La numérotation a été conservée et l’absence du repère 7 reste à vérifier sur une autre édition. Le changement de scène abrupt de l’indice 537 a été marqué par un saut de paragraphe, sans ajout de texte. La phrase allemande à l’indice 699 paraît lacunaire et a été rendue d’après le contexte. Dans le message de l’indice 412, `KÜBERWACHT` a été lu comme `K ÜBERWACHT`, ce que confirme l’indice 457. La graphie « Knur » à l’indice 553 a été interprétée comme renvoyant à K. Les fragments brouillés antérieurs sont reproduits tels quels.
 
 Le rendu Markdown compte 714 blocs, dont sept numéros de section et onze séparateurs de scène. Les 657 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `1405633529904c365b3ae2e4b2a32c79d487b1ac232ca5163857cc2ad8719fb2`.
+
+## Numéro 1392 — première vérification
+
+Les 752 paragraphes non vides de l’original (indices 0 à 751) ont été comparés. Source du recueil 1350–1399, `OEBPS/Text/index_split_072.xhtml`, SHA-256 `35a244c5d482c39483570fafeb2e6273e9f6fc98b920ad2463d3f4d188ad85c1`. Corrections d’omissions, d’attributions, de contresens, de chiffres (notamment 46,55 % de la vitesse de la lumière et 0,002 seconde), de noms et de ruptures de dialogue. Les deux dates coupées ont été réunies et les trois séparateurs de scène rétablis.
+
+L’original désigne la vedette par « TC-J 1 » à l’indice 378 et par « TS-J 1 » à ses quatre mentions ultérieures. Le français harmonise en « TS-J 1 ». La mention « Bild 2 » à l’indice 604 a été écartée du récit : le XHTML consulté ne contient aucune balise d’image, et l’illustration reste à vérifier sur une autre édition. Les termes « système de couplage para » et « décrochage » (manœuvre ATG) restent à recouper lors de la passe de fidélité.
+
+Le rendu Markdown compte 752 blocs, dont neuf numéros de section et trois séparateurs de scène. Les 398 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `29267a5f6eab8d6fc9f66584fe5ce4826db202d0a7bc54d10acaaf6259ceac79`.
