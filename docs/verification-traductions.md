@@ -1662,3 +1662,11 @@ Les 696 blocs non vides de l’original ont été comparés (indices 0 à 695). 
 La variante « Rel » (indice 59) a été harmonisée en « Kel ». Les coquilles « Metem » (48) et « Schiff eh » (139) ont été interprétées d’après le contexte. L’effectif de 238 Hauri (481) est conservé malgré les trois équipages de 78 indiqués plus tôt. Le renvoi « Bild 2 » (438) a été retiré du corps du récit. Aucune illustration associée n’est intégrée au fichier source et l’image reste à identifier. Le nom Plandeuter est conservé. Le titre français des Princes de la Déchéance et le terme « fusion duelle » restent à recouper.
 
 Le rendu Markdown compte 746 blocs, dont douze numéros de section et douze séparateurs de scène. Les 495 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `e648431f8d3f5a1fdb4e3a8811b28564e9e03448b2bbfe0e97e794538645f735`.
+
+## Numéro 1398 — première vérification
+
+Les 726 blocs non vides de l’original ont été comparés (indices 0 à 725). Source du recueil 1350–1399, `OEBPS/Text/index_split_084.xhtml`, SHA-256 `a8374ea96b08fcdf1fed21947b00115980a24d8cc6a68a32f48c6de1d57847d0`. Le XHTML contient 754 paragraphes, dont 28 vides liés aux espacements de mise en page. Aucun séparateur de scène ni aucune illustration incorporée n’a été relevé. Le titre français du résumé était déjà présent. Les numéros 4 et 7, accolés à des paragraphes dans la source, sont affichés séparément.
+
+Les distances et dimensions données aux indices 111, 302, 311 et 407 sont conservées malgré les divergences apparentes. Les graphies Li et Ly ont été harmonisées en Vee Yii Li. Des changements de locuteur implicites ont été interprétés d’après le contexte, notamment aux indices 282, 308, 353, 388 et 720.
+
+Le rendu Markdown compte 833 blocs, dont sept numéros de section. Les 716 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `1e27de1e50e76701ad36d5acf372c9df4d2670bb408c7696164c4aedd77f87c1`.
