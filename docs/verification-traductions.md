@@ -1654,3 +1654,11 @@ Les 760 blocs non vides de l’original ont été comparés (indices 0 à 759). 
 À l’indice 113, l’original fait s’étendre un continent des deux côtés de lui-même. Le détail géographique incohérent reste à vérifier dans une autre édition. Aux indices 238 et 260, la menace et le changement de locuteur ont été interprétés d’après le contexte. Aux indices 313, 485 et 629, la syntaxe ou la graphie défectueuse a été interprétée d’après les phrases voisines. Les variantes Jiska et Jisca ont été harmonisées en Jiska. La graphie Tipukh du récit remplace la coquille Tlpukh de la liste des personnages.
 
 Le rendu Markdown compte 793 blocs, dont neuf numéros de section et dix séparateurs de scène. Les 622 paires de guillemets sont équilibrées sans imbrication. L’original ne contient aucune illustration incorporée. SHA-256 du corps français `748604e483bae20b0da583cff06b4dd9184183f056edac00909c61e7751e6282`.
+
+## Numéro 1397 — première vérification
+
+Les 696 blocs non vides de l’original ont été comparés (indices 0 à 695). Source du recueil 1350–1399, `OEBPS/Text/index_split_082.xhtml`, SHA-256 `e7960a11f52d5279d54802513409ace005583fee75d0f60d54a67b9735d11d94`. Les douze séparateurs de scène ont été rétablis (indices 18, 47, 96, 168, 238, 354, 385, 414, 514, 529, 577, 680). Le titre français du résumé était déjà présent. Les corrections couvrent notamment les résidus allemands, les contresens, les attributions et les erreurs numériques.
+
+La variante « Rel » (indice 59) a été harmonisée en « Kel ». Les coquilles « Metem » (48) et « Schiff eh » (139) ont été interprétées d’après le contexte. L’effectif de 238 Hauri (481) est conservé malgré les trois équipages de 78 indiqués plus tôt. Le renvoi « Bild 2 » (438) a été retiré du corps du récit. Aucune illustration associée n’est intégrée au fichier source et l’image reste à identifier. Le nom Plandeuter est conservé. Le titre français des Princes de la Déchéance et le terme « fusion duelle » restent à recouper.
+
+Le rendu Markdown compte 746 blocs, dont douze numéros de section et douze séparateurs de scène. Les 495 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `e648431f8d3f5a1fdb4e3a8811b28564e9e03448b2bbfe0e97e794538645f735`.
