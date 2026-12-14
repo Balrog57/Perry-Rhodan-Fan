@@ -38,12 +38,10 @@ const cycleItems = sameCollection
 
 const currentIndex = cycleItems.findIndex(ch => ch.id === item.id);
 const chapterNumber = item.data.chapterNumber;
-const prevItem = cycleItems[currentIndex - 1] ?? (isChapitre
-  ? sameCollection.find(ch => ch.data.chapterNumber === chapterNumber - 1)
-  : null);
-const nextItem = cycleItems[currentIndex + 1] ?? (isChapitre
-  ? sameCollection.find(ch => ch.data.chapterNumber === chapterNumber + 1)
-  : null);
+const prevItem = cycleItems[currentIndex - 1]
+  ?? sameCollection.find(ch => ch.data.chapterNumber === chapterNumber - 1);
+const nextItem = cycleItems[currentIndex + 1]
+  ?? sameCollection.find(ch => ch.data.chapterNumber === chapterNumber + 1);
 ---
 
 <Layout title={`${item.data.title} - Perry Rhodan Fan`}>
