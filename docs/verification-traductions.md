@@ -1646,3 +1646,11 @@ Les 711 blocs non vides de l’original ont été comparés (indices 0 à 710). 
 À l’indice 101, le remerciement adressé à Alex a été attribué à Deighton à partir du contexte. La formulation de l’indice 355 a été interprétée d’après la phrase suivante sur les reflets énergétiques. À l’indice 395, la présence de la CHETUMAL dans la liste des vaisseaux pris pour cible est conservée malgré son départ en reconnaissance. À l’indice 522, la mention de la BELEM est conservée malgré le contexte de la panne de la BOGOTA. La graphie « Surprise 111 » de l’indice 675 a été corrigée en « Surprise III ». Les noms Nansar et Anansar et les valeurs numériques du texte source sont conservés. Le nom français du Six Maléfique reste à recouper.
 
 Le rendu Markdown compte 714 blocs, sept numéros de section, quatorze séparateurs de scène et une liste de huit points pour le rapport du LPV. Les 390 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `fa79b6dce7bea6b9cf7c081f187d5902858774b7c766163e40bca5b37821a422`.
+
+## Numéro 1396 — première vérification
+
+Les 760 blocs non vides de l’original ont été comparés (indices 0 à 759). Source du recueil 1350–1399, `OEBPS/Text/index_split_080.xhtml`, SHA-256 `09f3ad3695a669e0a456824d85beef8fceaafbc235a2b971241d1075f4c14644`. Les dix séparateurs de scène ont été rétablis (indices 39, 53, 124, 151, 191, 476, 531, 564, 610 et 653). Les corrections couvrent les résidus allemands, la ponctuation, les attributions, les phrases déformées et les contresens.
+
+À l’indice 113, l’original fait s’étendre un continent des deux côtés de lui-même. Le détail géographique incohérent reste à vérifier dans une autre édition. Aux indices 238 et 260, la menace et le changement de locuteur ont été interprétés d’après le contexte. Aux indices 313, 485 et 629, la syntaxe ou la graphie défectueuse a été interprétée d’après les phrases voisines. Les variantes Jiska et Jisca ont été harmonisées en Jiska. La graphie Tipukh du récit remplace la coquille Tlpukh de la liste des personnages.
+
+Le rendu Markdown compte 793 blocs, dont neuf numéros de section et dix séparateurs de scène. Les 622 paires de guillemets sont équilibrées sans imbrication. L’original ne contient aucune illustration incorporée. SHA-256 du corps français `748604e483bae20b0da583cff06b4dd9184183f056edac00909c61e7751e6282`.
