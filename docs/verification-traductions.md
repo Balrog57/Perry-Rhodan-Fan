@@ -1670,3 +1670,11 @@ Les 726 blocs non vides de l’original ont été comparés (indices 0 à 725). 
 Les distances et dimensions données aux indices 111, 302, 311 et 407 sont conservées malgré les divergences apparentes. Les graphies Li et Ly ont été harmonisées en Vee Yii Li. Des changements de locuteur implicites ont été interprétés d’après le contexte, notamment aux indices 282, 308, 353, 388 et 720.
 
 Le rendu Markdown compte 833 blocs, dont sept numéros de section. Les 716 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `1e27de1e50e76701ad36d5acf372c9df4d2670bb408c7696164c4aedd77f87c1`.
+
+## Numéro 1399 — première vérification
+
+Les 532 blocs non vides de l’original ont été comparés (indices 0 à 531). Source du recueil 1350–1399, `OEBPS/Text/index_split_088.xhtml`, SHA-256 `f52ff27374bfee953bb1ac8727fa2a3ad78d98daff305e205a1db1fdb14621d4`. Le XHTML contient 549 paragraphes, dont 17 vides. Aucun séparateur de scène ni aucune illustration incorporée n’a été relevé. Le titre source ESTARTU figure dans les métadonnées et le titre français du résumé était déjà présent. Les titres « Le plan », « L’exécution » et « La prophétie » ont été séparés du récit. La numérotation commence au numéro 2 dans cet original.
+
+Le décompte des vaisseaux varie aux indices 8, 70, 95 et 423. Les nombres de l’original sont conservés. « Anschluß » (130) a été interprété comme une probable coquille pour « Abschluß ». Les graphies « Kalo » et « Mystiken » ont été harmonisées avec « halo » et « Mystikon » (200, 345, 346, 363 et 372). Le XHTML a perdu ou aplati des exposants dans le calcul de Rhodan (378). Les formes 2 puissance 33, 2 puissance 32 et 5 puissance 32 millisecondes sont restituées d’après le contexte. Les approximations du calcul et la relation exponentielle annoncée à l’indice 267 restent à recouper dans une autre édition.
+
+Le rendu Markdown compte 591 blocs. Les 304 paires de guillemets sont équilibrées sans imbrication. SHA-256 du corps français `3ec84b026374933146ca8b1ca9f96da2f30fdfcc0761300d6f150e83910beba1`.
